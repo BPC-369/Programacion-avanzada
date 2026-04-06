@@ -1,7 +1,7 @@
 // Copyright Epic Games, Inc. All Rights Reserved.
 
 #include "NavesLAB01USFXPawn.h"
-#include "NavesLAB01USFXProjectile.h"
+#include "Bala.h"
 #include "TimerManager.h"
 #include "UObject/ConstructorHelpers.h"
 #include "Camera/CameraComponent.h"
@@ -50,6 +50,8 @@ ANavesLAB01USFXPawn::ANavesLAB01USFXPawn()
 	GunOffset = FVector(90.f, 0.f, 0.f);
 	FireRate = 0.1f;
 	bCanFire = true;
+	//
+	Vida = 200.0f;// 
 }
 
 void ANavesLAB01USFXPawn::SetupPlayerInputComponent(class UInputComponent* PlayerInputComponent)
@@ -115,7 +117,7 @@ void ANavesLAB01USFXPawn::FireShot(FVector FireDirection)
 			if (World != nullptr)
 			{
 				// spawn the projectile
-				World->SpawnActor<ANavesLAB01USFXProjectile>(SpawnLocation, FireRotation);
+				World->SpawnActor<ABala>(SpawnLocation, FireRotation);
 			}
 
 			bCanFire = false;
@@ -137,3 +139,31 @@ void ANavesLAB01USFXPawn::ShotTimerExpired()
 	bCanFire = true;
 }
 
+float ANavesLAB01USFXPawn::TakeDamage(float DamageAmount, struct FDamageEvent const& DamageEvent, class AController* EventInstigator, AActor* DamageCauser)
+{
+	// Dejamos que Unreal haga sus cálculos matemáticos base
+	float DanioAplicado = Super::TakeDamage(DamageAmount, DamageEvent, EventInstigator, DamageCauser);
+
+	// Nos restamos la vida
+	Vida = Vida - DanioAplicado;
+
+	// Un chivato ROJO en pantalla para avisarte que te están atacando
+	if (GEngine)
+	{
+		GEngine->AddOnScreenDebugMessage(-1, 2.0f, FColor::Red, FString::Printf(TEXT("¡ALERTA! Escudos al %f"), Vida));
+	}
+
+	// Si tu vida llega a 0...
+	if (Vida <= 0.0f)
+	{
+		if (GEngine)
+		{
+			GEngine->AddOnScreenDebugMessage(-1, 5.0f, FColor::Red, TEXT("¡NUESTRA NAVE HA SIDO DESTRUIDA! GAME OVER."));
+		}
+
+		// Aquí destruimos tu nave
+		Destroy();
+	}
+
+	return DanioAplicado;
+}

@@ -1,5 +1,5 @@
-D:\src_SIS457\NavesLAB01USFX\Intermediate\Build\Win64\UE4Editor\Development\NavesLAB01USFX\Definitions.NavesLAB01USFX.h
-D:\src_SIS457\NavesLAB01USFX\Source\NavesLAB01USFX\EnemigoAereo.h
-D:\src_SIS457\NavesLAB01USFX\Source\NavesLAB01USFX\Enemigo.h
-D:\src_SIS457\NavesLAB01USFX\Intermediate\Build\Win64\UE4Editor\Inc\NavesLAB01USFX\Enemigo.generated.h
-D:\src_SIS457\NavesLAB01USFX\Intermediate\Build\Win64\UE4Editor\Inc\NavesLAB01USFX\EnemigoAereo.generated.h
+C:\Users\Dell\Documents\Unreal Projects\NavesLAB01USFX\Intermediate\Build\Win64\UE4Editor\Development\NavesLAB01USFX\Definitions.NavesLAB01USFX.h
+C:\Users\Dell\Documents\Unreal Projects\NavesLAB01USFX\Source\NavesLAB01USFX\EnemigoAereo.h
+C:\Users\Dell\Documents\Unreal Projects\NavesLAB01USFX\Source\NavesLAB01USFX\Enemigo.h
+C:\Users\Dell\Documents\Unreal Projects\NavesLAB01USFX\Intermediate\Build\Win64\UE4Editor\Inc\NavesLAB01USFX\Enemigo.generated.h
+C:\Users\Dell\Documents\Unreal Projects\NavesLAB01USFX\Intermediate\Build\Win64\UE4Editor\Inc\NavesLAB01USFX\EnemigoAereo.generated.h

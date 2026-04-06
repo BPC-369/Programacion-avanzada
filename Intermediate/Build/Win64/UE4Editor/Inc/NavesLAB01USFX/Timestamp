@@ -1,7 +1,16 @@
-D:\src_SIS457\NavesLAB01USFX\Source\NavesLAB01USFX\Enemigo.h
-D:\src_SIS457\NavesLAB01USFX\Source\NavesLAB01USFX\EnemigoAereo.h
-D:\src_SIS457\NavesLAB01USFX\Source\NavesLAB01USFX\EnemigoTerrestre.h
-D:\src_SIS457\NavesLAB01USFX\Source\NavesLAB01USFX\NavesLAB01USFXProjectile.h
-D:\src_SIS457\NavesLAB01USFX\Source\NavesLAB01USFX\NavesLAB01USFXGameMode.h
-D:\src_SIS457\NavesLAB01USFX\Source\NavesLAB01USFX\NavesLAB01USFXPawn.h
-D:\src_SIS457\NavesLAB01USFX\Source\NavesLAB01USFX\EnemigoAcuatico.h
+C:\Users\Dell\Documents\Unreal Projects\NavesLAB01USFX\Source\NavesLAB01USFX\Bala.h
+C:\Users\Dell\Documents\Unreal Projects\NavesLAB01USFX\Source\NavesLAB01USFX\Enemigo.h
+C:\Users\Dell\Documents\Unreal Projects\NavesLAB01USFX\Source\NavesLAB01USFX\EnemigoAcuatico.h
+C:\Users\Dell\Documents\Unreal Projects\NavesLAB01USFX\Source\NavesLAB01USFX\EnemigoTerrestre.h
+C:\Users\Dell\Documents\Unreal Projects\NavesLAB01USFX\Source\NavesLAB01USFX\Muro.h
+C:\Users\Dell\Documents\Unreal Projects\NavesLAB01USFX\Source\NavesLAB01USFX\GeneradorLaberinto.h
+C:\Users\Dell\Documents\Unreal Projects\NavesLAB01USFX\Source\NavesLAB01USFX\MuroMovible.h
+C:\Users\Dell\Documents\Unreal Projects\NavesLAB01USFX\Source\NavesLAB01USFX\MuroTrampa.h
+C:\Users\Dell\Documents\Unreal Projects\NavesLAB01USFX\Source\NavesLAB01USFX\NaveEnemigo.h
+C:\Users\Dell\Documents\Unreal Projects\NavesLAB01USFX\Source\NavesLAB01USFX\EnemigoAereo.h
+C:\Users\Dell\Documents\Unreal Projects\NavesLAB01USFX\Source\NavesLAB01USFX\NaveEnemigoAtento.h
+C:\Users\Dell\Documents\Unreal Projects\NavesLAB01USFX\Source\NavesLAB01USFX\NaveEnemigoDespistado.h
+C:\Users\Dell\Documents\Unreal Projects\NavesLAB01USFX\Source\NavesLAB01USFX\NavesLAB01USFXGameMode.h
+C:\Users\Dell\Documents\Unreal Projects\NavesLAB01USFX\Source\NavesLAB01USFX\NavesLAB01USFXPawn.h
+C:\Users\Dell\Documents\Unreal Projects\NavesLAB01USFX\Source\NavesLAB01USFX\NavesLAB01USFXProjectile.h
+C:\Users\Dell\Documents\Unreal Projects\NavesLAB01USFX\Source\NavesLAB01USFX\MuroBloqueo.h

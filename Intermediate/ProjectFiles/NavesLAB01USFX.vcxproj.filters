@@ -3,7 +3,7 @@
   <ItemGroup>
     <None Include="..\..\NavesLAB01USFX.uproject" />
     <Filter Include="Source">
-      <UniqueIdentifier>{F5D3B015-0BCC-44DE-98C5-F9DB8282C322}</UniqueIdentifier>
+      <UniqueIdentifier>{CE09A6B4-D9BD-4142-A25D-62397C1F4D46}</UniqueIdentifier>
     </Filter>
     <None Include="..\..\Source\NavesLAB01USFX.Target.cs">
       <Filter>Source</Filter>
@@ -14,7 +14,7 @@
     <None Include="..\..\.gitattributes" />
     <None Include="..\..\.gitignore" />
     <Filter Include="Config">
-      <UniqueIdentifier>{ABDB8078-3CA9-402D-B68E-062C69F017AE}</UniqueIdentifier>
+      <UniqueIdentifier>{6A974018-26FC-4127-85BB-83D085C127F6}</UniqueIdentifier>
     </Filter>
     <None Include="..\..\Config\DefaultEditor.ini">
       <Filter>Config</Filter>
@@ -32,8 +32,14 @@
       <Filter>Config</Filter>
     </None>
     <Filter Include="Source\NavesLAB01USFX">
-      <UniqueIdentifier>{A747E0BA-4786-48C9-BD16-04E9DDFDF721}</UniqueIdentifier>
+      <UniqueIdentifier>{57E61305-3777-46FD-BEDE-5C91E73457F6}</UniqueIdentifier>
     </Filter>
+    <ClCompile Include="..\..\Source\NavesLAB01USFX\Bala.cpp">
+      <Filter>Source\NavesLAB01USFX</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesLAB01USFX\Bala.h">
+      <Filter>Source\NavesLAB01USFX</Filter>
+    </ClInclude>
     <ClCompile Include="..\..\Source\NavesLAB01USFX\Enemigo.cpp">
       <Filter>Source\NavesLAB01USFX</Filter>
     </ClCompile>
@@ -56,6 +62,54 @@
       <Filter>Source\NavesLAB01USFX</Filter>
     </ClCompile>
     <ClInclude Include="..\..\Source\NavesLAB01USFX\EnemigoTerrestre.h">
+      <Filter>Source\NavesLAB01USFX</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesLAB01USFX\GeneradorLaberinto.cpp">
+      <Filter>Source\NavesLAB01USFX</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesLAB01USFX\GeneradorLaberinto.h">
+      <Filter>Source\NavesLAB01USFX</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesLAB01USFX\Muro.cpp">
+      <Filter>Source\NavesLAB01USFX</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesLAB01USFX\Muro.h">
+      <Filter>Source\NavesLAB01USFX</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesLAB01USFX\MuroBloqueo.cpp">
+      <Filter>Source\NavesLAB01USFX</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesLAB01USFX\MuroBloqueo.h">
+      <Filter>Source\NavesLAB01USFX</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesLAB01USFX\MuroMovible.cpp">
+      <Filter>Source\NavesLAB01USFX</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesLAB01USFX\MuroMovible.h">
+      <Filter>Source\NavesLAB01USFX</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesLAB01USFX\MuroTrampa.cpp">
+      <Filter>Source\NavesLAB01USFX</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesLAB01USFX\MuroTrampa.h">
+      <Filter>Source\NavesLAB01USFX</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesLAB01USFX\NaveEnemigo.cpp">
+      <Filter>Source\NavesLAB01USFX</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesLAB01USFX\NaveEnemigo.h">
+      <Filter>Source\NavesLAB01USFX</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesLAB01USFX\NaveEnemigoAtento.cpp">
+      <Filter>Source\NavesLAB01USFX</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesLAB01USFX\NaveEnemigoAtento.h">
+      <Filter>Source\NavesLAB01USFX</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesLAB01USFX\NaveEnemigoDespistado.cpp">
+      <Filter>Source\NavesLAB01USFX</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesLAB01USFX\NaveEnemigoDespistado.h">
       <Filter>Source\NavesLAB01USFX</Filter>
     </ClInclude>
     <None Include="..\..\Source\NavesLAB01USFX\NavesLAB01USFX.Build.cs">

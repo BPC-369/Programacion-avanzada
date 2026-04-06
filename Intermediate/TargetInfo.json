@@ -2,12 +2,12 @@
 	"Targets": [
 		{
 			"Name": "NavesLAB01USFX",
-			"Path": "D:\\src_SIS457\\NavesLAB01USFX\\Source\\NavesLAB01USFX.Target.cs",
+			"Path": "C:\\Users\\Dell\\Documents\\Unreal Projects\\NavesLAB01USFX\\Source\\NavesLAB01USFX.Target.cs",
 			"Type": "Game"
 		},
 		{
 			"Name": "NavesLAB01USFXEditor",
-			"Path": "D:\\src_SIS457\\NavesLAB01USFX\\Source\\NavesLAB01USFXEditor.Target.cs",
+			"Path": "C:\\Users\\Dell\\Documents\\Unreal Projects\\NavesLAB01USFX\\Source\\NavesLAB01USFXEditor.Target.cs",
 			"Type": "Editor"
 		}
 	]

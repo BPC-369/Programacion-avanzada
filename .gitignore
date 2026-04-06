@@ -361,3 +361,13 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# =========================
+# UNREAL ENGINE FOLDERS
+# =========================
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+*.uproject.local

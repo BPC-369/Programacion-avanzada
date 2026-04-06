@@ -1,8 +1,8 @@
 {
 	"SourceFiles": [
-		"D:\\src_SIS457\\NavesLAB01USFX\\Source\\NavesLAB01USFX\\NavesLAB01USFX.Build.cs",
-		"D:\\src_SIS457\\NavesLAB01USFX\\Source\\NavesLAB01USFX.Target.cs",
-		"D:\\src_SIS457\\NavesLAB01USFX\\Source\\NavesLAB01USFXEditor.Target.cs"
+		"C:\\Users\\Dell\\Documents\\Unreal Projects\\NavesLAB01USFX\\Source\\NavesLAB01USFX\\NavesLAB01USFX.Build.cs",
+		"C:\\Users\\Dell\\Documents\\Unreal Projects\\NavesLAB01USFX\\Source\\NavesLAB01USFX.Target.cs",
+		"C:\\Users\\Dell\\Documents\\Unreal Projects\\NavesLAB01USFX\\Source\\NavesLAB01USFXEditor.Target.cs"
 	],
 	"EngineVersion": "4.27.2"
 }

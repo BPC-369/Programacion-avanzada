@@ -1,11 +1,11 @@
-D:\src_SIS457\NavesLAB01USFX\Intermediate\Build\Win64\UE4Editor\Development\NavesLAB01USFX\Definitions.NavesLAB01USFX.h
+C:\Users\Dell\Documents\Unreal Projects\NavesLAB01USFX\Intermediate\Build\Win64\UE4Editor\Development\NavesLAB01USFX\Definitions.NavesLAB01USFX.h
 C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/GeneratedCppIncludes.h
 C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/MetaData.h
-D:\src_SIS457\NavesLAB01USFX\Source\NavesLAB01USFX/NavesLAB01USFXPawn.h
+C:\Users\Dell\Documents\Unreal Projects\NavesLAB01USFX\Source\NavesLAB01USFX/NavesLAB01USFXPawn.h
 C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/Character.h
 C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/CharacterMovementReplication.h
 C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\CharacterMovementReplication.generated.h
 C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/RootMotionSource.h
 C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\RootMotionSource.generated.h
 C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\Character.generated.h
-D:\src_SIS457\NavesLAB01USFX\Intermediate\Build\Win64\UE4Editor\Inc\NavesLAB01USFX\NavesLAB01USFXPawn.generated.h
+C:\Users\Dell\Documents\Unreal Projects\NavesLAB01USFX\Intermediate\Build\Win64\UE4Editor\Inc\NavesLAB01USFX\NavesLAB01USFXPawn.generated.h

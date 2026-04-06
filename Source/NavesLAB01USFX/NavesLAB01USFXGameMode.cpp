@@ -15,7 +15,7 @@ ANavesLAB01USFXGameMode::ANavesLAB01USFXGameMode()
 void ANavesLAB01USFXGameMode::BeginPlay()
 {
 	Super::BeginPlay();
-
+/*
     UWorld* World = GetWorld();
     if (!World) return;
 
@@ -38,13 +38,13 @@ void ANavesLAB01USFXGameMode::BeginPlay()
     
     // Iniciar timer cada 5 seg
     GetWorldTimerManager().SetTimer(TimerFormacion, this, &ANavesLAB01USFXGameMode::FormarNavesFrentePawn, IntervaloFormacion, true);
-    
+*/
 }
 
 void ANavesLAB01USFXGameMode::Tick(float DeltaTime)
 {
 }
-
+/*
 void ANavesLAB01USFXGameMode::FormarNavesFrentePawn()
 {
     if (!PlayerPawn || AEnemigos.Num() == 0) 
@@ -84,7 +84,8 @@ void ANavesLAB01USFXGameMode::FormarNavesFrentePawn()
             FVector NuevaUbicacion = UbicacionJugador + RotacionJugador.RotateVector(FVector(200, DesplazamientoY, 0));
             AEnemigos[i]->SetActorLocation(NuevaUbicacion);
         }
-	}*/
+	}
 }
+*/
 
 
