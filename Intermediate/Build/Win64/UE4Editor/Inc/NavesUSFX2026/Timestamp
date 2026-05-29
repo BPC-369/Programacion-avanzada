@@ -1,9 +1,39 @@
-D:\src_SIS457\NavesUSFX2026\Source\NavesUSFX2026\Bloque.h
-D:\src_SIS457\NavesUSFX2026\Source\NavesUSFX2026\Enemigo.h
-D:\src_SIS457\NavesUSFX2026\Source\NavesUSFX2026\NavesUSFX2026GameMode.h
-D:\src_SIS457\NavesUSFX2026\Source\NavesUSFX2026\NavesUSFX2026Projectile.h
-D:\src_SIS457\NavesUSFX2026\Source\NavesUSFX2026\ObstaculoEnemigo.h
-D:\src_SIS457\NavesUSFX2026\Source\NavesUSFX2026\NavesUSFX2026Pawn.h
-D:\src_SIS457\NavesUSFX2026\Source\NavesUSFX2026\GeneradorLaberinto.h
-D:\src_SIS457\NavesUSFX2026\Source\NavesUSFX2026\Bonus.h
-D:\src_SIS457\NavesUSFX2026\Source\NavesUSFX2026\EnemigoAnimal.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\Amigo.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\AmigoSofisticado.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\Bloque.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\AmigoArmado.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\AmigoBasico.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\BloqueMadera.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\Bonus.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\BloqueConcreto.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\BuilderPlataforma.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\Decorador.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\DirectorPlataformas.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\Edificio.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\Enemigo.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\EnemigoAlienigena.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\EnemigoAnimal.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\EnemigoFantasma.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\DecoradorAmigo.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\EscenarioEspacial.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\EscenarioTerrestre.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\FacadeEscenario.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\FacadeNivel.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\FactoryNaves.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\FactoryTemaEspacial.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\GeneradorLaberinto.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\NaveBasica.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\NaveGfe.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\NaveRapida.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\Naves.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\FactoryTema.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\NavesUSFX2026Pawn.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\NavesUSFX2026Projectile.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\Obstaculo.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\ObstaculoEnemigo.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\NavesUSFX2026GameMode.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\Pared.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\Escenario.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\FactoryTemaTerrestre.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\BloqueMetalico.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\Asteroide.h

@@ -9,6 +9,12 @@
 class ABonus;
 class AGeneradorLaberinto;
 
+enum class ETemaJuego : uint8
+{
+	Espacial,
+	Terrestre
+};
+
 UCLASS(MinimalAPI)
 class ANavesUSFX2026GameMode : public AGameModeBase
 {
@@ -30,10 +36,12 @@ protected:
 
 	ABonus* BonusInstancia;
 
+	ETemaJuego TemaActual;
+
 public:
 	virtual void Tick(float DeltaTime) override;
-
-	
+	virtual void GenerarNaves();
+	void GenerarEscenario();
 };
 
 

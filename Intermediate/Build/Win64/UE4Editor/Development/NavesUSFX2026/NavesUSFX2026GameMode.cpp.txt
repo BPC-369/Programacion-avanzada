@@ -1,23 +1,43 @@
-D:\src_SIS457\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX2026\Definitions.NavesUSFX2026.h
-D:\src_SIS457\NavesUSFX2026\Source\NavesUSFX2026\NavesUSFX2026GameMode.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX2026\Definitions.NavesUSFX2026.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\NavesUSFX2026GameMode.h
 C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/GameModeBase.h
 C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\Engine/ServerStatReplicator.h
 C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\ServerStatReplicator.generated.h
 C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\GameModeBase.generated.h
-D:\src_SIS457\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\NavesUSFX2026GameMode.generated.h
-D:\src_SIS457\NavesUSFX2026\Source\NavesUSFX2026\NavesUSFX2026Pawn.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\NavesUSFX2026GameMode.generated.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\NavesUSFX2026Pawn.h
 C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/Character.h
 C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/CharacterMovementReplication.h
 C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\CharacterMovementReplication.generated.h
 C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/RootMotionSource.h
 C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\RootMotionSource.generated.h
 C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\Character.generated.h
-D:\src_SIS457\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\NavesUSFX2026Pawn.generated.h
-D:\src_SIS457\NavesUSFX2026\Source\NavesUSFX2026\GeneradorLaberinto.h
-D:\src_SIS457\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\GeneradorLaberinto.generated.h
-D:\src_SIS457\NavesUSFX2026\Source\NavesUSFX2026\Bloque.h
-D:\src_SIS457\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\Bloque.generated.h
-D:\src_SIS457\NavesUSFX2026\Source\NavesUSFX2026\Bonus.h
-D:\src_SIS457\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\Bonus.generated.h
-D:\src_SIS457\NavesUSFX2026\Source\NavesUSFX2026\EnemigoAnimal.h
-D:\src_SIS457\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\EnemigoAnimal.generated.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\NavesUSFX2026Pawn.generated.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\GeneradorLaberinto.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\GeneradorLaberinto.generated.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\Bloque.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\Bloque.generated.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\Bonus.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\Bonus.generated.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\EnemigoAnimal.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\EnemigoAnimal.generated.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\NaveBasica.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\Naves.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\Naves.generated.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\NaveBasica.generated.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\NaveRapida.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\NaveRapida.generated.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\NaveGfe.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\NaveGfe.generated.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\FactoryNaves.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\FactoryNaves.generated.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\FactoryTema.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\Escenario.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\Escenario.generated.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\Obstaculo.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\Obstaculo.generated.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\FactoryTema.generated.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\FactoryTemaEspacial.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\FactoryTemaEspacial.generated.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\FactoryTemaTerrestre.h
+C:\Users\Dell\Documents\Unreal Projects\NavesUSFX2026\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX2026\FactoryTemaTerrestre.generated.h
